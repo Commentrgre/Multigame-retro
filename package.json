@@ -1,0 +1,28 @@
+{
+  "name": "multigame-retro",
+  "version": "1.0.0",
+  "description": "Plateforme de jeux multijoueurs rétro avec Ludo, Tic-Tac-Toe, Domino et Pierre-Feuille-Ciseaux",
+  "private": true,
+  "scripts": {
+    "install:all": "cd server && npm install && cd ../client && npm install",
+    "dev": "concurrently \"cd server && npm start\" \"cd client && npm start\"",
+    "start:server": "cd server && npm start",
+    "start:client": "cd client && npm start",
+    "build:client": "cd client && npm run build",
+    "test": "cd tests && npm test"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "multiplayer",
+    "games",
+    "ludo",
+    "websocket",
+    "react",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+
